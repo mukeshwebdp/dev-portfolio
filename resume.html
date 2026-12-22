@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mukesh Kumar Singh — App Developer CV</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: #050816;
+            color: #e8ecf4;
+            padding: 2rem 1rem;
+            line-height: 1.6;
+        }
+        .toolbar {
+            max-width: 820px;
+            margin: 0 auto 1.25rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        .toolbar-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 0.65rem 1.3rem;
+            border-radius: 50px;
+            border: 1px solid rgba(255,255,255,0.14);
+            background: rgba(255,255,255,0.06);
+            color: #fff;
+            text-decoration: none;
+            font-family: inherit;
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .toolbar-btn.primary {
+            background: linear-gradient(135deg, #6C63FF, #00D4FF);
+            border: none;
+        }
+        .sheet {
+            max-width: 820px;
+            margin: 0 auto;
+            background: #0d1117;
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 20px;
+            padding: 2.8rem;
+            box-shadow: 0 25px 70px rgba(0,0,0,0.45);
+        }
+        header {
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            padding-bottom: 1.5rem;
+            margin-bottom: 1.8rem;
+        }
+        h1 {
+            font-size: 2.1rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+        .role {
+            color: #00D4FF;
+            font-weight: 600;
+            font-size: 1.05rem;
+            margin-top: 0.25rem;
+        }
+        .meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem 1.5rem;
+            margin-top: 0.9rem;
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.72);
+        }
+        section { margin-bottom: 1.8rem; }
+        section:last-child { margin-bottom: 0; }
+        h2 {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #6C63FF;
+            margin-bottom: 0.85rem;
+            font-family: 'JetBrains Mono', monospace;
+        }
+        p { color: rgba(255,255,255,0.82); font-size: 0.96rem; }
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+        .chip {
+            padding: 0.35rem 0.85rem;
+            border-radius: 50px;
+            background: rgba(108,99,255,0.12);
+            border: 1px solid rgba(108,99,255,0.3);
+            font-size: 0.84rem;
+            color: #e8ecf4;
+        }
+        .item {
+            padding: 1.1rem 1.25rem;
+            border-radius: 12px;
+            background: rgba(255,255,255,0.03);
+            border: 1px solid rgba(255,255,255,0.07);
+            margin-bottom: 1rem;
+        }
+        .item:last-child { margin-bottom: 0; }
+        .item-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 0.45rem;
+        }
+        .item-title { font-size: 1.05rem; font-weight: 700; }
+        .item-sub {
+            font-size: 0.82rem;
+            color: #00D4FF;
+            font-family: 'JetBrains Mono', monospace;
+        }
+        ul {
+            padding-left: 1.2rem;
+            margin-top: 0.4rem;
+            color: rgba(255,255,255,0.78);
+            font-size: 0.92rem;
+        }
+        li { margin-bottom: 0.25rem; }
+        .note {
+            margin-top: 1.2rem;
+            font-size: 0.82rem;
+            color: rgba(255,255,255,0.5);
+            text-align: center;
+        }
+        @media print {
+            body { background: #fff; color: #111; padding: 0; }
+            .toolbar, .note { display: none !important; }
+            .sheet {
+                background: #fff;
+                border: none;
+                border-radius: 0;
+                box-shadow: none;
+                padding: 1rem 1.2rem;
+                max-width: 100%;
+            }
+            header { border-bottom-color: #d1d5db; }
+            .role, .item-sub { color: #3730a3; }
+            h2 { color: #4338ca; }
+            p, ul, .meta { color: #374151; }
+            .chip {
+                background: #eef2ff;
+                border-color: #c7d2fe;
+                color: #1e1b4b;
+            }
+            .item {
+                background: #f9fafb;
+                border-color: #e5e7eb;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="toolbar">
+        <a href="index.html" class="toolbar-btn">← Back to Portfolio</a>
+        <button type="button" class="toolbar-btn primary" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+
+    <main class="sheet">
+        <header>
+            <h1>Mukesh Kumar Singh</h1>
+            <div class="role">App Developer · Flutter, Android Native &amp; Jetpack Compose</div>
+            <div class="meta">
+                <span>📍 India</span>
+                <span>✉️ mukesh@example.com</span>
+                <span>🔗 GitHub / LinkedIn (add your URLs)</span>
+            </div>
+        </header>
+
+        <section>
+            <h2>Summary</h2>
+            <p>
+                Passionate App Developer with 1 year of hands-on experience designing and building
+                cross-platform and native mobile applications using Flutter, Dart, Android Native,
+                and Jetpack Compose. Focused on clean architecture, responsive UI/UX, REST API
+                integration, and Firebase-powered mobile products.
+            </p>
+        </section>
+
+        <section>
+            <h2>Experience</h2>
+            <div class="item">
+                <div class="item-head">
+                    <span class="item-title">App Developer</span>
+                    <span class="item-sub">1+ Year Experience</span>
+                </div>
+                <ul>
+                    <li>Built and shipped two mobile applications (Wellify and RoofScore) using Flutter and Dart.</li>
+                    <li>Implemented REST API integrations, Firebase backend services, and state management (Provider, GetX, BLoC).</li>
+                    <li>Crafted clean, responsive mobile interfaces with smooth animations and reusable widgets.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Key Projects</h2>
+            <div class="item">
+                <div class="item-head">
+                    <span class="item-title">Wellify</span>
+                    <span class="item-sub">Health &amp; Wellness · Flutter, Firebase</span>
+                </div>
+                <p>Health and wellness tracking app enabling users to monitor daily metrics, set goals, and maintain healthy habits.</p>
+                <ul>
+                    <li>Real-time health metric tracking (steps, heart rate, water intake, sleep) with animated charts.</li>
+                    <li>Firebase Firestore backend integration and push notification support.</li>
+                </ul>
+            </div>
+            <div class="item">
+                <div class="item-head">
+                    <span class="item-title">RoofScore</span>
+                    <span class="item-sub">Real Estate Tech · Flutter, REST API, Maps</span>
+                </div>
+                <p>AI-powered roof condition assessment app for real estate professionals with automated scoring and reports.</p>
+                <ul>
+                    <li>Photo capture and condition analysis workflow with 0–100 scoring visualization.</li>
+                    <li>Google Maps integration, property history tracking, and detailed PDF report generation.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Technical Skills</h2>
+            <div class="skills-list">
+                <span class="chip">Flutter</span>
+                <span class="chip">Dart</span>
+                <span class="chip">Firebase</span>
+                <span class="chip">REST API / Dio</span>
+                <span class="chip">Provider / GetX / BLoC</span>
+                <span class="chip">Hive / SharedPreferences</span>
+                <span class="chip">Android Native</span>
+                <span class="chip">Jetpack Compose</span>
+                <span class="chip">UI/UX Design</span>
+                <span class="chip">Git &amp; GitHub</span>
+                <span class="chip">VS Code / Android Studio</span>
+                <span class="chip">Figma / Postman</span>
+            </div>
+        </section>
+    </main>
+
+    <p class="note">Replace placeholder email &amp; profile links in resume.html before printing to PDF.</p>
+</body>
+</html>
